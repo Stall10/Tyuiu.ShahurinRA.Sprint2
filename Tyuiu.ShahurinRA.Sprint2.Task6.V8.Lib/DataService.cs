@@ -12,6 +12,6 @@ public class DataService : ISprint2Task6V8
             throw new ArgumentOutOfRangeException(nameof(m), "Число не соответствует месяцу.");
 
         DateTime previous = new DateTime(2025, n, m).AddDays(-1);
-        return previous.ToString("d.M", CultureInfo.InvariantCulture);
+        return previous.ToString("dd.MM", CultureInfo.InvariantCulture);
     }
 }
